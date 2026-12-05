@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI Kit - Rescate Animal GonRey</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Encabezado del Design System -->
+  <header id="header-uikit">
+    <div>
+      <h1>Design System — Rescate Animal GonRey</h1>
+      <p>Salvar, Cuidar y Devolver la Esperanza • Guía de Estilos y Componentes UI</p>
+    </div>
+  </header>
+
+
+  <main class="contenedor-fluido">
+
+    <!-- 1. Paleta de colores corporativa -->
+    <section class="seccion-ui">
+      <h2>1. Paleta de Colores Corporativa (:root)</h2>
+      <div class="grid-paleta">
+        <div class="muestra-color" style="background-color: var(--color-primario);">Primario (#1B4D2E)</div>
+        <div class="muestra-color" style="background-color: var(--color-secundario);">Secundario (#9E5A2B)</div>
+       <div class="muestra-color" style="background-color: var(--color-exito);">Éxito (#356B20)</div>
+        <div class="muestra-color" style="background-color: var(--color-advertencia);">Advertencia (#805000)</div>
+       <div class="muestra-color" style="background-color: var(--color-peligro);">Peligro (#A51F1F)</div>
+      </div>
+    </section>
+
+    <!-- 2. Botones -->
+    <section class="seccion-ui">
+      <h2>2. Botones (Estados :hover y :focus)</h2>
+      <div class="grupo-botones">
+        <button type="button" class="btn btn-primario">Registrar Rescate</button>
+        <button type="button" class="btn btn-secundario">Consultar Ficha</button>
+        <button type="button" class="btn btn-peligro">Reportar Emergencia</button>
+      </div>
+    </section>
+
+    <!-- 3. Formularios -->
+    <section class="seccion-ui">
+      <h2>3. Formularios (Campos de texto y selección)</h2>
+      <form class="grid-formulario">
+        <div class="form-group">
+          <label for="nombre-animal" class="form-label">Nombre o Código del Animal</label>
+          <input type="text" id="nombre-animal" class="form-control" placeholder="Ej. Toby - Canino rescatado">
+        </div>
+
+        <div class="form-group">
+          <label for="edad-animal" class="form-label">Edad Estimada (meses)</label>
+          <input type="number" id="edad-animal" class="form-control" placeholder="Ej. 8">
+        </div>
+
+        <div class="form-group">
+          <label for="urgencia-caso" class="form-label">Nivel de Urgencia del Caso</label>
+          <select id="urgencia-caso" class="form-control">
+            <option value="">Seleccione una prioridad...</option>
+            <option value="alta">Alta - Atención veterinaria inmediata</option>
+            <option value="media">Media - En observación y resguardo</option>
+            <option value="baja">Baja - Listo para proceso de adopción o liberación</option>
+          </select>
+        </div>
+      </form>
+    </section>
+
+    <!-- 4. Alertas / Badges -->
+    <section class="seccion-ui">
+      <h2>4. Alertas y Estados (Badges)</h2>
+      <div class="grupo-badges">
+        <span class="badge badge-alta">Urgencia Alta</span>
+        <span class="badge badge-media">Urgencia Media</span>
+        <span class="badge badge-baja">Urgencia Baja</span>
+      </div>
+    </section>
+
+    <!-- 5. Tarjetas (Cards) -->
+    <section class="seccion-ui">
+      <h2>5. Tarjetas de Casos de Rescate (Cards)</h2>
+      <div class="grid-cards">
+        
+        <article class="card">
+          <span class="badge badge-alta card-badge-esquina">Alta</span>
+          <div class="card-body">
+            <h3 class="card-title">Caso #001 — Canela</h3>
+            <p class="card-meta">Especie: Canino • Zona: Centro</p>
+            <p>Animal rescatado con deshidratación severa. Requiere atención veterinaria inmediata y resguardo.</p>
+          </div>
+          <div class="card-footer">
+            <button type="button" class="btn btn-primario">Atender Caso</button>
+            <button type="button" class="btn btn-peligro">Emergencia</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="badge badge-media card-badge-esquina">Media</span>
+          <div class="card-body">
+            <h3 class="card-title">Caso #002 — Michi</h3>
+            <p class="card-meta">Especie: Felino • Zona: Norte</p>
+            <p>En hogar temporal tras curación de herida superficial. Pendiente de esquema de vacunación.</p>
+          </div>
+          <div class="card-footer">
+            <button type="button" class="btn btn-secundario">Ver Ficha</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="badge badge-baja card-badge-esquina">Baja</span>
+          <div class="card-body">
+            <h3 class="card-title">Caso #003 — Bambi</h3>
+            <p class="card-meta">Especie: Fauna Silvestre • Reserva</p>
+            <p>Completamente recuperado y evaluado por biólogos. Listo para su reinserción en hábitat natural.</p>
+          </div>
+          <div class="card-footer">
+            <button type="button" class="btn btn-primario">Gestionar Alta</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
