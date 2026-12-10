@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Listado de casos de rescate animal">
+    <title>Consultar rescates - Sistema de Rescate Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="header-uikit">
+        <div class="header-contenido">
+            <img src="assets/img/logo.jpeg" alt="Logo oficial de GonRey" class="logo-gonrey">
+            <div>
+                <span class="marca-gonrey">GonRey</span>
+                <h1>Sistema de Control de Rescate y Adopción Animal</h1>
+                <p>Consulta de animales rescatados.</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-principal" aria-label="Menú principal">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="reportar.html">Reportar un animal</a></li>
+            <li><a href="rescates.html" class="activo">Consultar rescates</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor-fluido">
+
+        <section class="seccion-ui" aria-labelledby="titulo-rescates">
+
+            <h2 id="titulo-rescates">Listado de casos de rescate</h2>
+
+            <article>
+                <h3>Registro de animales rescatados</h3>
+
+                <p>
+                    En esta sección se presenta la información de los
+                    casos de rescate registrados en el sistema.
+                </p>
+
+                <div class="tabla-responsive">
+                    <table class="tabla-gonrey">
+
+                        <caption>Casos de rescate de ejemplo</caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">N.º</th>
+                                <th scope="col">Nombre del caso</th>
+                                <th scope="col">Categoría</th>
+                                <th scope="col">Urgencia</th>
+                                <th scope="col">Estado</th>
+                            </tr>
+                        </thead>
+
+                       <tbody>
+                            <tr>
+                                <td data-label="N.º">1</td>
+                                <td data-label="Nombre del caso">Perro encontrado en la calle</td>
+                                <td data-label="Categoría">Perro</td>
+                                <td data-label="Urgencia"><span class="badge badge-alta">Alta</span></td>
+                                <td data-label="Estado">Rescatado</td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="N.º">2</td>
+                                <td data-label="Nombre del caso">Gato con lesión en una pata</td>
+                                <td data-label="Categoría">Gato</td>
+                                <td data-label="Urgencia"><span class="badge badge-media">Media</span></td>
+                                <td data-label="Estado">En tratamiento</td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="N.º">3</td>
+                                <td data-label="Nombre del caso">Ave silvestre encontrada</td>
+                                <td data-label="Categoría">Fauna silvestre</td>
+                                <td data-label="Urgencia"><span class="badge badge-baja">Baja</span></td>
+                                <td data-label="Estado">En adopción</td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="N.º">4</td>
+                                <td data-label="Nombre del caso">Perro abandonado en un parque</td>
+                                <td data-label="Categoría">Perro</td>
+                                <td data-label="Urgencia"><span class="badge badge-alta">Alta</span></td>
+                                <td data-label="Estado">En tratamiento</td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="N.º">5</td>
+                                <td data-label="Nombre del caso">Gato rescatado de una vivienda</td>
+                                <td data-label="Categoría">Gato</td>
+                                <td data-label="Urgencia"><span class="badge badge-media">Media</span></td>
+                                <td data-label="Estado">Rescatado</td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="N.º">6</td>
+                                <td data-label="Nombre del caso">Tortuga encontrada en peligro</td>
+                                <td data-label="Categoría">Fauna silvestre</td>
+                                <td data-label="Urgencia"><span class="badge badge-alta">Alta</span></td>
+                                <td data-label="Estado">En evaluación</td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="N.º">7</td>
+                                <td data-label="Nombre del caso">Cachorro encontrado sin compañía</td>
+                                <td data-label="Categoría">Perro</td>
+                                <td data-label="Urgencia"><span class="badge badge-baja">Baja</span></td>
+                                <td data-label="Estado">En adopción</td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="N.º">8</td>
+                                <td data-label="Nombre del caso">Gato con problemas de movilidad</td>
+                                <td data-label="Categoría">Gato</td>
+                                <td data-label="Urgencia"><span class="badge badge-alta">Alta</span></td>
+                                <td data-label="Estado">En tratamiento</td>
+                            </tr>
+                        </tbody>
+
+
+                    </table>
+                </div>
+
+                <p>
+                    Nota: Los registros presentados son ejemplos
+                    utilizados para representar la estructura de la tabla.
+                </p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer class="footer-gonrey">
+        <p>Sistema de Control de Rescate y Adopción Animal.</p>
+        <p>Proyecto académico - Universidad Técnica de Manabí.</p>
+        <p>Todos los derechos reservados &copy; 2026.</p>
+    </footer>
+
+</body>
+</html>
+

@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario para registrar animales rescatados">
+    <title>Reportar un animal - Sistema de Rescate Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="header-uikit">
+        <div class="header-contenido">
+            <img src="assets/img/logo.jpeg" alt="Logo oficial de GonRey" class="logo-gonrey">
+            <div>
+                <span class="marca-gonrey">GonRey</span>
+                <h1>Sistema de Control de Rescate y Adopción Animal</h1>
+                <p>Protegiendo y ayudando a los animales que necesitan rescate.</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-principal" aria-label="Menú principal">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="reportar.html" class="activo">Reportar un animal</a></li>
+            <li><a href="rescates.html">Consultar rescates</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor-fluido">
+
+        <section class="seccion-ui" aria-labelledby="titulo-formulario">
+
+            <h2 id="titulo-formulario">
+                Formulario de ingreso de un animal rescatado
+            </h2>
+
+            <article>
+
+                <h3>Datos del caso de rescate</h3>
+
+                <p>
+                    Complete los siguientes campos con la información
+                    del animal que necesita ayuda.
+                </p>
+
+                <form action="#" method="get">
+
+                    <div class="grid-formulario">
+
+                        <div class="form-group">
+                            <label for="titulo" class="form-label">
+                                Título del caso o nombre provisional:
+                            </label>
+
+                            <input type="text"
+                                   id="titulo"
+                                   name="titulo"
+                                   class="form-control"
+                                   placeholder="Ingrese el nombre o título del caso"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="categoria" class="form-label">
+                                Categoría del animal:
+                            </label>
+
+                            <select id="categoria" name="categoria" class="form-control" required>
+                                <option value="">Seleccione una categoría</option>
+                                <option value="perros">Perros</option>
+                                <option value="gatos">Gatos</option>
+                                <option value="fauna-silvestre">Fauna silvestre</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <fieldset>
+                            <legend>Nivel de urgencia médica:</legend>
+
+                            <input type="radio"
+                                   id="alta"
+                                   name="urgencia"
+                                   value="Alta"
+                                   required>
+                            <label for="alta">Alta</label>
+
+                            <input type="radio"
+                                   id="media"
+                                   name="urgencia"
+                                   value="Media">
+                            <label for="media">Media</label>
+
+                            <input type="radio"
+                                   id="baja"
+                                   name="urgencia"
+                                   value="Baja">
+                            <label for="baja">Baja</label>
+                        </fieldset>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="descripcion" class="form-label">
+                            Descripción del estado en que se encontró:
+                        </label>
+
+                        <textarea id="descripcion"
+                                  name="descripcion"
+                                  class="form-control"
+                                  rows="6"
+                                  placeholder="Describa el estado del animal rescatado..."
+                                  required></textarea>
+                    </div>
+
+                    <div class="grupo-botones">
+                        <button type="submit" class="btn btn-primario">
+                            Enviar reporte
+                        </button>
+                    </div>
+
+                </form>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer class="footer-gonrey">
+        <p>Sistema de Control de Rescate y Adopción Animal.</p>
+        <p>Proyecto académico - Universidad Técnica de Manabí.</p>
+        <p>Todos los derechos reservados &copy; 2026.</p>
+    </footer>
+
+</body>
+</html>
+

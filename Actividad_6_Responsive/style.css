@@ -1,0 +1,660 @@
+/* =========================================================
+   SISTEMA DE DISEÑO UI - RESCATE ANIMAL GONREY
+   Librería de componentes desarrollada con CSS3 puro
+   ========================================================= */
+
+
+/* =========================================================
+   1. VARIABLES Y CONFIGURACIÓN GENERAL
+   ========================================================= */
+
+:root {
+    /* Colores corporativos */
+    --color-primario: #1b4d2e;
+    --color-primario-oscuro: #11331e;
+    --color-primario-suave: #e6f0ea;
+
+    --color-secundario: #9e5a2b;
+    --color-secundario-oscuro: #7a421d;
+    --color-secundario-suave: #f7ede6;
+
+    /* Colores de estado */
+    --color-exito: #356b20;
+    --color-exito-bg: #dcfce7;
+
+    --color-advertencia: #805000;
+    --color-advertencia-bg: #fef3c7;
+
+    --color-peligro: #a51f1f;
+    --color-peligro-oscuro: #801818;
+    --color-peligro-bg: #fed7d7;
+
+    /* Colores neutros */
+    --color-fondo: #f2f0e8;
+    --color-superficie: #ffffff;
+    --color-texto: #1a202c;
+    --color-texto-suave: #4a5568;
+    --color-borde: #d6d1c7;
+
+    /* Variables de diseño */
+    --fuente-base: Arial, Helvetica, sans-serif;
+    --radio-borde: 8px;
+    --sombra-card: 0 4px 12px rgba(27, 77, 46, 0.10);
+    --transicion: all 0.2s ease-in-out;
+}
+
+
+/* =========================================================
+   2. MODELO DE CAJAS Y ESTILOS GENERALES
+   ========================================================= */
+
+html {
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: var(--fuente-base);
+    background: linear-gradient(
+        180deg,
+        var(--color-primario-suave) 0%,
+        var(--color-fondo) 50%,
+        var(--color-secundario-suave) 100%
+    );
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   3. ENCABEZADO DEL SISTEMA
+   ========================================================= */
+
+#header-uikit {
+    background: linear-gradient(
+        135deg,
+        var(--color-primario),
+        var(--color-secundario)
+    );
+    color: #ffffff;
+    padding: 1.5rem 5%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+#header-uikit h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+#header-uikit h1 + p {
+    margin: 0.25rem 0 0;
+    font-size: 0.95rem;
+    opacity: 0.95;
+}
+
+
+/* =========================================================
+   4. CONTENEDOR Y SECCIONES
+   ========================================================= */
+
+.contenedor-fluido {
+    width: 90%;
+    max-width: 1100px;
+    margin: 2rem auto;
+}
+
+.seccion-ui {
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-left: 5px solid var(--color-primario);
+    border-radius: var(--radio-borde);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--sombra-card);
+}
+
+/* Alternancia de colores en las secciones */
+.seccion-ui:nth-child(even) {
+    border-left-color: var(--color-secundario);
+}
+
+.seccion-ui > h2 {
+    margin-top: 0;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--color-primario-suave);
+    color: var(--color-primario);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   5. COMPONENTE: PALETA DE COLORES
+   ========================================================= */
+
+.grid-paleta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+}
+
+.muestra-color {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem;
+    border-radius: var(--radio-borde);
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-align: center;
+    box-shadow: var(--sombra-card);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================================================
+   6. COMPONENTE: BOTONES
+   ========================================================= */
+
+.grupo-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.65rem 1.25rem;
+    font-family: var(--fuente-base);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+    border: 2px solid transparent;
+    border-radius: var(--radio-borde);
+    cursor: pointer;
+    transition: var(--transicion);
+}
+
+/* Accesibilidad: enfoque mediante teclado */
+.btn:focus {
+    outline: 3px solid var(--color-texto);
+    outline-offset: 3px;
+}
+
+/* Efecto al presionar */
+.btn:active {
+    transform: scale(0.98);
+}
+
+/* Botón primario */
+.btn-primario {
+    background-color: var(--color-primario);
+    color: #ffffff;
+}
+
+.btn-primario:hover {
+    background-color: var(--color-primario-oscuro);
+}
+
+/* Botón secundario */
+.btn-secundario {
+    background-color: var(--color-secundario);
+    color: #ffffff;
+}
+
+.btn-secundario:hover {
+    background-color: var(--color-secundario-oscuro);
+}
+
+/* Botón de peligro */
+.btn-peligro {
+    background-color: var(--color-peligro);
+    color: #ffffff;
+}
+
+.btn-peligro:hover {
+    background-color: var(--color-peligro-oscuro);
+}
+
+
+/* =========================================================
+   7. COMPONENTE: FORMULARIOS
+   ========================================================= */
+
+.grid-formulario {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: var(--color-texto);
+    font-weight: 600;
+}
+
+/* Campos de texto, números y selección */
+input[type="text"].form-control,
+input[type="number"].form-control,
+select.form-control {
+    width: 100%;
+    padding: 0.65rem 0.9rem;
+    font-family: var(--fuente-base);
+    font-size: 0.95rem;
+    color: var(--color-texto);
+    background-color: var(--color-superficie);
+    border: 1.5px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    transition: var(--transicion);
+}
+
+/* Efecto de enfoque en los campos */
+input[type="text"].form-control:focus,
+input[type="number"].form-control:focus,
+select.form-control:focus {
+    outline: 2px solid var(--color-primario);
+    outline-offset: 2px;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 3px rgba(27, 77, 46, 0.20);
+}
+
+
+/* =========================================================
+   8. COMPONENTE: ALERTAS Y BADGES
+   ========================================================= */
+
+.grupo-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.3rem 0.85rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Urgencia alta */
+.badge-alta {
+    background-color: var(--color-peligro-bg);
+    color: var(--color-peligro);
+    border: 1px solid var(--color-peligro);
+}
+
+/* Urgencia media */
+.badge-media {
+    background-color: var(--color-advertencia-bg);
+    color: var(--color-advertencia);
+    border: 1px solid var(--color-advertencia);
+}
+
+/* Urgencia baja */
+.badge-baja {
+    background-color: var(--color-exito-bg);
+    color: var(--color-exito);
+    border: 1px solid var(--color-exito);
+}
+
+
+/* =========================================================
+   9. COMPONENTE: TARJETAS DE CASOS
+   ========================================================= */
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-top: 5px solid var(--color-primario);
+    border-radius: var(--radio-borde);
+    box-shadow: var(--sombra-card);
+    transition: var(--transicion);
+}
+
+/* Efecto al pasar el cursor */
+
+/* Efecto al pasar el cursor */
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(27, 77, 46, 0.16);
+}
+
+/* Imágenes de las tarjetas */
+.card-img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background-color: var(--color-primario-suave);
+    display: block;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+/* Indicador de urgencia en las tarjetas */
+.card-badge-esquina {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+}
+
+.card-body {
+    padding: 1.25rem;
+    flex-grow: 1;
+}
+
+.card-title {
+    margin: 0 0 0.5rem;
+    padding-right: 4.5rem;
+    font-size: 1.15rem;
+    color: var(--color-primario);
+}
+
+.card-meta {
+    margin-bottom: 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--color-secundario);
+}
+
+.card-footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.9rem 1.25rem;
+    background-color: var(--color-primario-suave);
+    border-top: 1px solid var(--color-borde);
+}
+
+/* =========================================================
+   10. ENCABEZADO Y NAVEGACIÓN CON FLEXBOX
+   ========================================================= */
+
+.header-contenido {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.logo-gonrey {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    flex-shrink: 0;
+}
+
+.marca-gonrey {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 0.15rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 0.25rem;
+}
+
+.nav-principal {
+    background-color: var(--color-primario-oscuro);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.nav-principal ul {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0 5%;
+    max-width: 1100px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+.nav-principal a {
+    display: block;
+    padding: 0.9rem 1.25rem;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-bottom: 3px solid transparent;
+    transition: var(--transicion);
+}
+
+.nav-principal a:hover,
+.nav-principal a:focus {
+    background-color: var(--color-primario);
+    border-bottom-color: var(--color-secundario-suave);
+}
+
+.nav-principal a.activo {
+    background-color: var(--color-secundario);
+    border-bottom-color: #ffffff;
+}
+
+
+/* =========================================================
+   11. COMPLEMENTOS DE FORMULARIOS
+   ========================================================= */
+
+textarea.form-control {
+    width: 100%;
+    min-height: 140px;
+    padding: 0.65rem 0.9rem;
+    font-family: var(--fuente-base);
+    font-size: 0.95rem;
+    color: var(--color-texto);
+    background-color: var(--color-superficie);
+    border: 1.5px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    resize: vertical;
+    transition: var(--transicion);
+}
+
+textarea.form-control:focus {
+    outline: 2px solid var(--color-primario);
+    outline-offset: 2px;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 3px rgba(27, 77, 46, 0.20);
+}
+
+select.form-control {
+    width: 100%;
+}
+
+.form-group fieldset {
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.form-group legend {
+    color: var(--color-primario);
+    font-weight: 700;
+    padding: 0 0.4rem;
+}
+
+
+/* =========================================================
+   12. TABLAS ADAPTABLES
+   ========================================================= */
+
+.tabla-responsive {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: var(--radio-borde);
+    border: 1px solid var(--color-borde);
+    margin: 1rem 0;
+}
+
+.tabla-gonrey {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--color-superficie);
+    font-size: 0.95rem;
+}
+
+.tabla-gonrey th,
+.tabla-gonrey td {
+    padding: 0.85rem;
+    text-align: left;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.tabla-gonrey th {
+    background-color: var(--color-primario);
+    color: #ffffff;
+}
+
+.tabla-gonrey tbody tr:nth-child(even) {
+    background-color: var(--color-primario-suave);
+}
+
+.tabla-gonrey tbody tr:hover {
+    background-color: var(--color-secundario-suave);
+}
+
+
+/* =========================================================
+   13. PIE DE PÁGINA
+   ========================================================= */
+
+.footer-gonrey {
+    background-color: var(--color-primario-oscuro);
+    color: #ffffff;
+    text-align: center;
+    padding: 1.5rem 5%;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+}
+
+
+/* =========================================================
+   14. DISEÑO ADAPTABLE PARA TABLETAS Y MÓVILES
+   ========================================================= */
+
+/* =========================================================
+   14. DISEÑO ADAPTABLE PARA TABLETAS Y MÓVILES
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    #header-uikit {
+        padding: 1.5rem 1rem;
+        text-align: center;
+    }
+
+    .header-contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #header-uikit h1 {
+        font-size: 1.25rem;
+    }
+
+    .nav-principal ul {
+        flex-direction: column;
+        padding: 0;
+        gap: 0;
+    }
+
+    .nav-principal a {
+        text-align: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .contenedor-fluido {
+        width: 94%;
+    }
+
+    .seccion-ui {
+        padding: 1rem;
+    }
+
+    .grid-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .form-control,
+    textarea.form-control,
+    select.form-control {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .grupo-botones {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .card-footer {
+        flex-direction: column;
+    }
+    .tabla-responsive {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+    }
+
+    .tabla-gonrey {
+        font-size: 0.72rem;
+    }
+
+    .tabla-gonrey caption {
+        text-align: left;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+    }
+
+    .tabla-gonrey th,
+    .tabla-gonrey td {
+        padding: 0.4rem 0.35rem;
+    }
+
+    .tabla-gonrey .badge {
+        font-size: 0.62rem;
+        padding: 0.18rem 0.4rem;
+    }
+   }
